@@ -1,0 +1,61 @@
+body{
+    background-image: url(Assets/login\ bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+#card{
+    border: none;
+    background: transparent;
+  border-radius: 10px;
+  padding: 20px;
+}
+.card-body{
+    margin-left: 50px;
+  margin-left: 50px;
+}
+
+ .img-fluid{
+    margin-left: 140px ;
+ }
+#exampletext , #exampleInputEmail1 , #exampleInputPassword1{
+    border-bottom: 2px solid #a10c0c;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+}
+
+.form-label{
+    color:#a10c0c;
+    font-size: 16px;
+}
+
+.signup-btn{
+    color: white;
+    background-color: #a10c0c;
+    border:1px solid #a10c0c;
+    border-radius: 20px;
+    width: 90px;
+    height: 35px;
+    font-size: large;
+    margin-right: 150px;
+    margin-left: 50px;
+}
+
+.signin-btn{
+    background-color: #a10c0c;
+    border:1px solid #a10c0c;
+    border-radius: 20px;
+    width: 90px;
+    height: 35px;
+    font-size: large;
+}
+.signin-btn a{
+    text-decoration: none;
+    color:white;
+}

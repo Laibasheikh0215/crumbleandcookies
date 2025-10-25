@@ -1,0 +1,170 @@
+
+body{
+   
+    width: 100%;
+    height: 100%;
+}
+.carousel{
+    height: 600px;
+}
+
+.carousel-inner, .carousel-item, .carousel-item img{
+    height: 100%;
+}
+
+.carousel-caption h5{
+    font-size: 40px;
+}
+
+.carousel-caption p{
+    font-size: 30px;
+}
+
+.heading1{
+    margin-left: 100px;
+    
+}
+
+hr{
+    border: 2px solid steelblue;
+}
+.content {
+    width: 90%;
+    max-width: 600px;
+    text-align: right;
+    padding: 10px;
+  }
+  
+  
+.column2, .column1, .column3,.column4{
+    float:left;
+   }
+
+.search-btn{
+    border: 1px solid #a10c0c;
+    background-color: white; 
+    color:#a10c0c;
+    width: 90px;
+    height: 35px;
+    border-radius: 2px;
+    font-size: large; 
+}
+
+#title{
+    color:#a10c0c;
+    text-align: center;
+    font-size: 40px;
+}
+
+.Visit-btn{
+    background-color: #a10c0c;
+    color:white;
+    text-decoration: none;
+    height: 40px;
+    text-align: center;
+    padding-top: 5px;
+    font-size: 20px;
+    border-radius: 4px;
+}
+
+.Visit-btn:hover{
+    color: #a10c0c;
+    background-color: white;
+    border: 1px solid #a10c0c;
+    border-radius: 4px;
+    font-size: 20px;
+}
+
+#about-us{
+    background-color:white;
+    border: 2px solid   #a10c0c;
+    padding: 2px;
+
+}
+#about-us-content{
+    color:#a10c0c ;
+}
+#about-us-heading{
+    text-align: center;
+    color:#a10c0c;
+    text-decoration: double underline;
+}
+/* .gallery{
+    width: 100% !important;
+    height: 100rem;
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+    overflow: hidden;
+} */
+
+.webpage-img{
+    width: 100%;
+    overflow: hidden;
+}
+#newsletter{
+    padding-left: 70px;
+}
+
+
+.contact-us {
+    background-color: #a10c0c;
+    color: white;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 330px;
+    padding: 30px;
+}
+
+#contact{
+    text-align: left;
+}
+.contact-us h2 {
+    font-style: italic;
+}
+.contact-us button {
+    border: 1px solid white;
+    color: white;
+    padding: 10px 20px;
+    background-color: #a10c0c;
+    font-weight: bold;
+    margin-top: 15px;
+    cursor: pointer;
+}
+.contact-us button:hover {
+    /* background-color: #f8d7da; */
+    border: 1px solid #a10c0c;
+    background-color: white;
+    color: #a10c0c;
+}
+.image-box img {
+    width: 90%;
+    height: 50%;
+    margin-left: 150px;
+}
+
+footer{
+    background-color: #a10c0c;
+    padding-left: 30px;
+}
+
+#footer-heading{
+    color: white;
+    font-weight: 700;
+}
+
+#footer-content{
+    color: white;
+    text-decoration: none;
+}
+
+#sub-button{
+    background-color: #a10c0c;
+    border: 1px solid white;
+    color: white;
+}
+#footer-links{
+    text-decoration: none;
+    color: white;
+}

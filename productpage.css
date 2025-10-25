@@ -1,0 +1,73 @@
+#navbarDropdown, a {
+    color:aliceblue;
+}
+
+#flying-donut{
+    width: 300px;
+    margin-top: -100px;
+    margin-left: 100px;
+}   
+
+#Puff{
+    width: 300px;
+    margin-left:  70%;
+
+}
+.text-content{
+    color:#a10c0c;
+}
+.Square{
+    width: 400px;
+    height: 450px;
+    margin-top: 20px;
+    background-color: #a10c0c;
+    border-top-left-radius: 200px;
+    border-top-right-radius: 200px;
+    margin-left: auto; 
+    margin-right: 0;
+}
+
+.images{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.move-up {
+    position: relative;
+    top: -200px; 
+  }
+
+
+#three-cupcake {
+    width: 200px;
+    margin-right: 250px;
+    margin-top: -20px; 
+}
+
+#cookies {
+    width: 350px;
+    height: 550px;
+    margin-top: -230px; 
+margin-left: 30px;
+transform: rotate(5deg);
+}
+
+#one-cupcake {
+    width: 250px;
+    float: right;
+    margin-top: -270px;
+    margin-left: 350px; 
+    transform: rotate(20deg);
+}
+
+#donut2{
+ width:300px;
+ 
+}
+
+h5{
+    color:#a10c0c;
+}
+

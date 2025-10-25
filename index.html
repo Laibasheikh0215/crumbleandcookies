@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Creme & Crumble</title>
+    <link rel="stylesheet" href="style-index.css" />
+    <link rel="website icon" type="png" href="Assets/updated logo 1.png" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+  </head>
+
+  <body >
+    <!-- Creating navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light" style="background-color: #a10c0c">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"
+          ><img
+            src="Assets/cereme___crumble_white_-removebg-preview.png"
+            alt="logo"
+            style="width: 120px; height: 70px; margin-left: 40px"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-center fs-5"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link active dropdown-toggle"
+                id="navbarDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false" style="color: whitesmoke"
+                >Our Menu</a
+              >
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown" style="background-color: #a10c0c">
+                <li><a class="dropdown-item" href="#cookies" style="color: whitesmoke">Cookies</a></li>
+                <li><a class="dropdown-item" href="#pancakes" style="color: whitesmoke">Pancakes</a></li>
+                <li><a class="dropdown-item" href="#donuts" style="color: whitesmoke">Donuts</a></li>
+                <li><a class="dropdown-item" href="#croissant" style="color: whitesmoke">Croissant</a></li>
+                <li><a class="dropdown-item" href="#Cinnamon-Roll" style="color: whitesmoke">Cinnamon Rolls</a></li>
+                <li><a class="dropdown-item" href="#cakes" style="color: whitesmoke">Cakes</a></li>
+                <li><a class="dropdown-item" href="pizza" style="color: whitesmoke">Pizza</a></li>
+                <li><a class="dropdown-item" href="Snacks" style="color: whitesmoke">Snacks</a></li>
+                <li>
+                  <hr class="dropdown-divider" />
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#Exquisite-favorite" style="color: whitesmoke"
+                    >Exquisite Favorite</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#about-us"  style="color: whitesmoke"
+                >About Us</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#contact-us" style="color: whitesmoke"
+                >Contact Us</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="Deliverypage.html" style="color: whitesmoke">Delivery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="login.html" style="color: whitesmoke">Log In</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="signin.html" style="color: whitesmoke">Sign Up</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Creating modal for login section -->
+
+    <div
+      class="modal fade"
+      id="exampleModal"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title text-center" id="exampleModalLabel">
+              Log In
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <img
+              src="Assets/updated logo 1.png"
+              alt="Logo"
+              class="img-fluid"
+              id="login-logo"
+              style="max-width: 40%; height: 30%"
+            />
+
+            <div class="mb-3">
+              <label for="exampleInputEmail1" class="form-label"
+                >Email address</label
+              >
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Email"
+                id="exampleInputEmail1"
+                aria-describedby="emailHelp"
+              />
+              <div id="emailHelp" class="form-text">
+                We'll never share your email with anyone else.
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label for="exampleInputPassword1" class="form-label"
+                >Password:</label
+              >
+              <input
+                type="password"
+                class="form-control"
+                placeholder="7-8 characters"
+                id="exampleInputPassword1"
+              />
+              <div id="emailHelp" class="form-text">
+                We'll never share your email with anyone else.
+              </div>
+            </div>
+
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="checkbox"
+                value=""
+                id="defaultCheck1"
+              />
+              <label class="form-check-label" for="defaultCheck1">
+                Forget Password?
+              </label>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="submit" class="login-btn">Log In</button>
+            <button type="submit" class="signin-btn">
+              <a href="signin.html">Sign In</a>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Adding carousel -->
+    <div
+      id="carouselExampleCaptions"
+      class="carousel slide postion-relative"
+      data-bs-ride="carousel"
+    >
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="3"
+          aria-label="Slide 4"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="4"
+          aria-label="Slide 5"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="5"
+          aria-label="Slide 6"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="6"
+          aria-label="Slide 7"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="7"
+          aria-label="Slide 8"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="8"
+          aria-label="Slide 9"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="Assets/carousel1.jpg"
+            class="d-block w-100"
+            alt="carousel1"
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Cookies</h5>
+            <p><b>"Crunch into Happiness!"</b></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="Assets/carousel 2.jpg"
+            class="d-block w-100"
+            alt="carousel2"
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Pastry</h5>
+            <p><b>"Flaky, Creamy, Dreamy!"</b></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="Assets/carousel 3.jpg"
+            class="d-block w-100"
+            alt="carousel3"
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Donuts</h5>
+            <p><b>Donut Worry, Be Happy!</b></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="Assets/carousel 4.jpg"
+            class="d-block w-100"
+            alt="carousel4"
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Cinnamon Rolls</h5>
+            <p><b>"Golden, Glazed, and Oh-So-Tempting!"</b></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="Assets/croissant.jpg"
+            class="d-block w-100"
+            alt="carousel5"
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Croissants</h5>
+            <p><b>"Indulge in Buttery Perfection!"</b></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="Assets/Carousel 6.jpg"
+            class="d-block w-100"
+            alt="carousel6"
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Cakes</h5>
+            <p><b>"Baked to Perfection, Frosted with Joy!"</b></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="Assets/snacks.jpg" class="d-block w-100" alt="carousel7" />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Snacks</h5>
+            <p><b>"Crunch, Munch, and Savor the Fun!"</b></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="Assets/carousel 8.jpg"
+            class="d-block w-100"
+            alt="carousel8"
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Breads</h5>
+            <p><b>"Golden Crust, Soft Heart!"</b></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="Assets/carousel 9.jpg"
+            class="d-block w-100"
+            alt="carousel9"
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Pizza</h5>
+            <p><b>"Cheesy, Saucy, and Simply Irresistble!"</b></p>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <div
+      class="heading1 position-absolute top-50 start-0 translate-middle-y text-white"
+    >
+      <h2 class="fs-4 fs-md-3 fs-lg-2">Welcome to</h2>
+      <h1 class="fs-4 fs-md-3 fs-lg-2">Creme & Crumble.</h1>
+    </div>
+
+    <!-- Adding logo section -->
+    <hr />
+
+    <div
+      class="logo1 d-flex justify-content-center align-items-center"
+      style="height: 50vh"
+    >
+      <img
+        src="Assets/updated logo 1.png"
+        alt="Logo"
+        class="img-fluid"
+        style="max-width: 80%; height: auto"
+      />
+    </div>
+
+    <hr />
+
+    <!-- Adding Our Exquisite Favorite section -->
+    <div class="Exquisite-favorite" id="Exquisite-favorite">
+      <h2
+        class="Exquisite-favorite-heading"
+        id="title"
+        style="padding-top: 0px; padding-bottom: 10px"
+      >
+        Exquisite Favorite
+      </h2>
+      <div class="row">
+        <div class="col-sm-3">
+          <div class="card h-100">
+            <img
+              src="Assets/Red velvet cinnamon rolls.jpg"
+              class="card-img-top"
+              alt="Cinnamon-Roll"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Red Velvet Cinnamon Roll</h5>
+              <p class="card-text">
+                A perfect fusion of rich red velvet and warm cinnamon goodness!
+              </p>
+              <a href="#" class="Visit-btn">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-3">
+          <div class="card h-100">
+            <img
+              src="Assets/Strawberry custurd croissant1.jpg"
+              class="card-img-top"
+              alt="croissant"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Strawberry Custard Croissant</h5>
+              <p class="card-text">
+                Flaky, buttery croissant filled with luscious strawberry
+                custard!
+              </p>
+              <a href="#" class="Visit-btn">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-3">
+          <div class="card h-100">
+            <img
+              src="Assets/choco muffins 3.jpg"
+              class="card-img-top"
+              alt="muffis"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Dark Chocolate Muffins</h5>
+              <p class="card-text">
+                Moist, rich, and bursting with bold chocolate taste!
+              </p>
+              <a href="#" class="Visit-btn">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-3">
+          <div class="card h-100">
+            <img
+              src="Assets/chocolate cake 4.jpg"
+              class="card-img-top"
+              alt="cake"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Choco Strawberry Cake</h5>
+              <p class="card-text">
+                A perfect blend of rich cocoa and fresh berries!
+              </p>
+              <a href="#" class="Visit-btn">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Adding banner section-->
+    <div class="banner1 position-relative my-4">
+      <img src="Assets/Banner 1.jpg" class="d-block w-100" alt="banner1" />
+      <div class="content position-absolute top-50 end-0 me-3 translate-middle-y text-white fw-bold">
+        <h1 class="h5 h4-md h3-lg">Indulge in the irresistible flavors of freshly</h1>
+        <h1 class="h5 h4-md h3-lg">baked goodness at Creme & Crumble!</h1>
+        <h3 class="h6 h5-md h4-lg">Whether you’re craving the perfect donut to sweeten your day,</h3>
+        <h3 class="h6 h5-md h4-lg">a buttery croissant for a delightful morning, or a decadent</h3>
+        <h3 class="h6 h5-md h4-lg">cake for your special celebrations, we’ve got you covered.</h3>
+      </div>
+    </div>
+
+    
+    <!-- <div
+      class="banner1 position-relative"
+      style="margin-top: 20px; margin-bottom: 20px"
+    >
+      <img src="Assets/Banner 1.jpg" class="d-block w-100" alt="banner1" />
+      <div
+        class="content position-absolute top-50 end-0 me-3 translate-middle-y text-white fw-bold"
+      >
+        <h1 class="h5 h4-md h3-lg">
+          >
+          Indulge in the irresistible flavors of freshly
+        </h1>
+        <h1 class="fs-sm-2 fs-md-3 fs-lg-4 fs-xl-5">
+          baked goodness at Creme & Crumble!
+        </h1>
+        <h3 class="fs-sm-2 fs-md-3 fs-lg-4 fs-xl-5">
+          Whether you’re craving the perfect donut to sweeten your day,
+        </h3>
+        <h3 class="fs-sm-2 fs-md-3 fs-lg-4 fs-xl-5">
+          a buttery croissant for a delightful morning, or a decadent
+        </h3>
+        <h3 class="fs-sm-2 fs-md-3 fs-lg-4 fs-xl-5">
+          cake for your special celebrations, we’ve got you covered.
+        </h3>
+      </div>
+    </div> -->
+
+    <!-- Adding Products Section -->
+    <div class="Our Menu">
+      <h2 class="Our-menu-heading" id="title">Our Products</h2>
+      <div class="row">
+        <div class="col-sm-3" id="cookies">
+          <div class="card h-90">
+            <img
+              src="Assets/cookies card.jpg"
+              class="card-img-top"
+              alt="Cookies"
+            />
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title">Cookies</h3>
+              <a href="productpage.html" class="Visit-btn">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-3" id="pancakes">
+          <div class="card h-90">
+            <img
+              src="Assets/pancake card.jpeg"
+              class="card-img-top"
+              alt="Pastry"
+            />
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title">Pancake</h3>
+              <a href="productpage.html" class="Visit-btn">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-3" id="donuts">
+          <div class="card h-90">
+            <img
+              src="Assets/donuts card.jpg"
+              class="card-img-top"
+              alt="Donuts"
+            />
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title">Donuts</h3>
+              <a href="productpage.html" class="Visit-btn">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-3" id="croissant">
+          <div class="card h-90">
+            <img
+              src="Assets/croissant card.jpg"
+              class="card-img-top"
+              alt="Croissant"
+            />
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title">Croissant</h3>
+              <a href="productpage.html" class="Visit-btn">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <br />
+
+    <div class="row">
+      <div class="col-sm-3" id="Cinnamon-Roll">
+        <div class="card h-90">
+          <img
+            src="Assets/cinnamon roll card.jpg"
+            class="card-img-top"
+            alt="Cinnamon-Roll"
+          />
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title">Cinnamon Roll</h3>
+            <a href="productpage.html" class="Visit-btn">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-3" id="cakes">
+        <div class="card h-90">
+          <img src="Assets/cake card.jpg" class="card-img-top" alt="Cake" />
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title">Cakes</h3>
+            <a href="productpage.html" class="Visit-btn">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-3">
+        <div class="card h-90">
+          <img src="Assets/pizza card.jpg" class="card-img-top" alt="Pizza" />
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title">Pizza</h3>
+            <a href="productpage.html" class="Visit-btn">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-3">
+        <div class="card h-90">
+          <img src="Assets/snacks card.jpg" class="card-img-top" alt="Snacks" />
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title">Snacks</h3>
+            <a href="productpage.html" class="Visit-btn">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Adding banner 2 section -->
+    <div class="banner2">
+      <img src="Assets/banner 2.jpg" class="d-block w-100" alt="banner1" />
+    </div>
+
+    <!-- Adding About us section -->
+    <div
+      class="card mb-3"
+      id="about-us"
+      style="max-width: 1050px; margin-left: 150px"
+    >
+      <div class="row g-0">
+        <div class="col-md-4">
+          <img
+            src="Assets/aboutus.jpg"
+            class="img-fluid rounded-start"
+            alt="about-us"
+          />
+        </div>
+        <div class="col-md-8">
+          <div class="card-body">
+            <h5 class="card-title" id="about-us-heading">About Us:</h5>
+            <p class="card-text" id="about-us-content">
+              Welcome to <b>Creme & Crumble</b>, where every bite tells a story
+              of passion, quality, and love for baking. Since our humble
+              beginnings, we’ve been committed to creating delightful treats
+              that bring joy to every occasion.
+            </p>
+            <h5 class="card-title" id="about-us-heading">Our Story:</h5>
+            <p class="card-text" id="about-us-content">
+              What started as a dream in a cozy kitchen has grown into a beloved
+              bakery known for its dedication to taste and craftsmanship. At
+              Sweet Bliss, we believe baking is an art, and every donut,
+              croissant, and cake is a masterpiece designed to bring smiles to
+              our customers.
+            </p>
+            <h5 class="card-title" id="about-us-heading">
+              What Makes Us Special?
+            </h5>
+            <p class="card-text" id="about-us-content">
+              <b>Freshness First:</b> All our treats are baked fresh daily,
+              using only the finest ingredients.
+            </p>
+            <p class="card-text" id="about-us-content">
+              <b>Handcrafted Perfection:</b>Every item is made with care, from
+              kneading the dough to the final sprinkle of sugar.
+            </p>
+            <p class="card-text" id="about-us-content">
+              <b>Passion for Flavor:</b>We take pride in offering a variety of
+              unique flavors and classic favorites to satisfy every craving.
+            </p>
+            <p class="card-text" id="about-us-content">
+              <b>Your Moments, Our Treats:</b>From birthdays to weddings and
+              every celebration in between, we create custom desserts that make
+              your moments unforgettable.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Adding images section -->
+<div class="webpage-img" >
+  <img src="Assets/webpage image .png" alt ="webpage">
+</div>
+
+    <!-- <div class="gallery col-lg-6 col-md-4 col-sm-4 mb-0 pb-0">
+      <div class="column1">
+        <div class="col-lg-6 col-md-4 col-sm-4">
+          <img src="Assets/image 1.jpg" style="width: 180px" />
+        </div>
+        <div class="col-lg-6 col-md-4 col-sm-4">
+          <img src="Assets/image 2.jpg" style="width: 180px" />
+        </div>
+        <div class="col-lg-6 col-md-4 col-sm-4">
+          <img src="Assets/image 3.jpg" style="width: 180px; height: 158px" />
+        </div>
+      </div>
+
+      <div class="column2">
+        <div class="col-lg-6 col-md-4 col-sm-4">
+          <img src="Assets/image 4.png" style="width: 180px; height: 150px" />
+        </div>
+        <div class="col-lg-6 col-md-4 col-sm-4">
+          <img src="Assets/image 5.jpg" style="width: 180px; height: 170px" />
+        </div>
+        <div class="col-lg-6 col-md-4 col-sm-4">
+          <img src="Assets/image 6.jpg" style="width: 180px" />
+        </div>
+      </div>
+
+      <div class="column3">
+        <div class="col-lg-6 col-md-4 col-sm-4">
+          <img src="Assets/image 7.jpg" style="width: 180px" />
+        </div>
+        <div class="col-lg-6 col-md-4 col-sm-4">
+          <img src="Assets/updated image 8.jpg" style="width: 180px" />
+        </div>
+        <div class="col-lg-6 col-md-4 col-sm-4">
+          <img src="Assets/image 9.jpg" style="width: 180px; height: 290px" />
+        </div>
+      </div>
+
+      <div class="column4">
+        <div class="col-lg-6 col-md-4 col-sm-4">
+          <img src="Assets/image 10.jpg" style="width: 180px" />
+        </div>
+        <div class="col-lg-6 col-md-4 col-sm-4">
+          <img src="Assets/image 11.jpg" style="width: 180px" />
+        </div>
+        <div class="col-lg-6 col-md-4 col-sm-4">
+          <img src="Assets/image 12.jpg" style="width: 180px; height: 263px" />
+        </div>
+      </div>
+
+      <div class="column5">
+        <div class="col-lg-6 col-md-4 col-sm-4">
+          <img src="Assets/image 13.jpg" style="width: 180px" />
+        </div>
+        <div class="col-lg-6 col-md-4 col-sm-4">
+          <img src="Assets/image 14.jpg" style="width: 180px" />
+        </div>
+        <div class="col-lg-6 col-md-4 col-sm-4">
+          <img src="Assets/image 15.jpg" style="width: 180px; height: 200px" />
+        </div>
+      </div>
+    </div> -->
+
+    <!-- Adding Contact Us section -->
+    <!-- <div class="Contact-us col-lg-6 col-md-8 col-sm-4">
+    <div class="Contact-us-content col-lg-6 col-md-8 col-sm-4">
+      <h4>Contact Us</h4>
+
+    </div>
+    <img src="Assets/contact us.jpg" class="img-fluid" alt="Contact-us">
+  </div> -->
+
+
+<!-- Creating contact us section -->
+    <div class="container my-5" id="contact-us">
+      <div class="row align-items-center">
+        <!-- Offer Section -->
+        <div class="col-lg-4 col-md-6">
+          <div class="contact-us text-center">
+            <h2 id="contact">Contact Us</h2>
+            <h6 id="contact">Visit Us:</h6>
+            <p id="contact">123 Sweet Street, Pastry Town, YourCity</p>
+            <h6 id="contact">Call Us:</h6>
+            <p id="contact">+1 (123) 456-7890</p>
+            <h6 id="contact">Email Us:</h6>
+            <p id="contact">hello@creme&crumble.com</p>
+            <button>To Order</button>
+          </div>
+        </div>
+
+        <!-- Image Section -->
+        <div class="col-lg-8 col-md-6">
+          <div class="image-box">
+            <img src="Assets/contact us.jpg" alt="Chocolate Cake" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Adding Footer section -->
+    <footer class="py-5">
+      <div class="row">
+        <div class="col-6 col-md-2 mb-3">
+          <h5 id="footer-heading">Quick Links</h5>
+          <ul class="nav flex-column">
+            <li class="nav-item mb-2" id="footer-content">
+              <a href="#navbarDropdown" class="nav-link p-0" id="footer-links"
+                >Our Menu</a
+              >
+            </li>
+            <li class="nav-item mb-2" id="footer-content">
+              <a href="#contact-us" class="nav-link p-0" id="footer-links"
+                >Contact Us</a
+              >
+            </li>
+            <li class="nav-item mb-2" id="footer-content">
+              <a href="#about-us" class="nav-link p-0" id="footer-links"
+                >About Us</a
+              >
+            </li>
+            <li class="nav-item mb-2" id="footer-content">
+              <a href="Deliverypage.html" class="nav-link p-0" id="footer-links"
+                >Delivery</a
+              >
+            </li>
+            <li class="nav-item mb-2" id="footer-content">
+              <a href="login.html" class="nav-link p-0" id="footer-links"
+                >Log In</a
+              >
+            </li>
+            <li class="nav-item mb-2" id="footer-content">
+              <a href="signin.html" class="nav-link p-0" id="footer-links"
+                >Sign In</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-2 mb-3">
+          <h5 id="footer-heading">Opening Timings</h5>
+          <ul class="nav flex-column">
+            <li class="nav-item mb-2" id="footer-content" class="nav-link p-0">
+              Monday to Friday
+            </li>
+            <li class="nav-item mb-2" id="footer-content" class="nav-link p-0">
+              8:00 AM to 9:00 PM
+            </li>
+            <li class="nav-item mb-2" id="footer-content" class="nav-link p-0">
+              Saturday and Sunday
+            </li>
+            <li class="nav-item mb-2" id="footer-content" class="nav-link p-0">
+              8:00 AM to 6:00 PM
+            </li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 offset-md-1 mb-3" id="newsletter">
+          <h5 id="footer-heading">Subscribe to our newsletter</h5>
+          <p id="footer-content">
+            Monthly digest of what's new and exciting from us.
+          </p>
+          <form>
+            <div class="d-flex w-100 gap-2">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Email address"
+                id="sub-button"
+              />
+              <button class="btn" type="submit" id="sub-button">
+                Subscribe
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="d-flex justify-content-between py-4 my-4 border-top">
+        <p id="footer-content">
+          &copy; 2025 Creme & Crumble, Inc. All rights reserved.
+        </p>
+        <ul class="list-unstyled d-flex me-5">
+          <li class="ms-3">
+            <a
+              class="link-dark"
+              href="https://www.instagram.com/laibasheikh8019?igsh=YW9jbTNqaHg3eGdz"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/733/733579.png"
+                width="24"
+            /></a>
+          </li>
+          <li class="ms-3">
+            <a
+              class="link-dark"
+              href="https://www.facebook.com/laiby.shykh?mibextid=ZbWKwL"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/733/733558.png"
+                width="24"
+            /></a>
+          </li>
+          <li class="ms-3">
+            <a class="link-dark" href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/733/733547.png"
+                width="24"
+            /></a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS (Including Popper) -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
